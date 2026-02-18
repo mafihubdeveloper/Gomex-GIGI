@@ -1,32 +1,27 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Thermometer, Battery, Zap, Shield, Snowflake, Cpu, BriefcaseBusiness, GraduationCap, HardHat, Plane } from "lucide-react";
+import { Thermometer, Battery, Zap, Shield, Snowflake, Cpu } from "lucide-react";
 import heroProduct from "@/assets/hero-product.jpg";
 import lifestyleOffice from "@/assets/lifestyle-office.jpg";
 import lifestyleOutdoor from "@/assets/lifestyle-outdoor.jpg";
-import productFront from "@/assets/product-front.jpg";
+import productAngle from "@/assets/product-angle1.jpg";
+import productTemp from "@/assets/product-detail-temp.jpg";
+import productOpen from "@/assets/product-open-food.jpg";
+import lifestyleCarry from "@/assets/lifestyle-carry.jpg";
+import productCharging from "@/assets/product-charging.jpg";
 import { products } from "@/data/products";
 
-const features = [
-  { icon: Thermometer, title: "Smart Temperature Control", desc: "Heat up to 80°C or cool down to 4°C with precision digital controls." },
-  { icon: Battery, title: "12-Hour Battery Life", desc: "Rechargeable lithium battery lasts your entire day on a single charge." },
-  { icon: Zap, title: "USB-C Fast Charging", desc: "Full charge in just 2.5 hours with universal USB-C connectivity." },
-  { icon: Shield, title: "Food-Grade Materials", desc: "304 stainless steel interior, BPA-free, leak-proof, and dishwasher-safe." },
-  { icon: Snowflake, title: "Dual Mode Technology", desc: "Switch between heating and cooling modes with a single button press." },
-  { icon: Cpu, title: "Smart Auto-Shutoff", desc: "Intelligent safety features with overheat protection and auto-shutoff." },
+const visualFeatures = [
+  { icon: Thermometer, title: "Smart Temperature Control", desc: "Heat up to 80°C or cool down to 4°C.", image: productTemp },
+  { icon: Battery, title: "12-Hour Battery Life", desc: "Lasts your entire day on a single charge.", image: productCharging },
+  { icon: Zap, title: "USB-C Fast Charging", desc: "Full charge in just 2.5 hours.", image: productAngle },
+  { icon: Shield, title: "Food-Grade Stainless Steel", desc: "BPA-free, leak-proof, dishwasher-safe.", image: productOpen },
 ];
 
 const steps = [
   { num: "01", title: "Pack Your Meal", desc: "Place your food in the stainless steel container and seal the leak-proof lid." },
   { num: "02", title: "Set Temperature", desc: "Use the digital display to choose your ideal temperature — hot or cold." },
   { num: "03", title: "Enjoy Anywhere", desc: "Your meal stays at the perfect temperature for up to 12 hours, wherever you are." },
-];
-
-const audiences = [
-  { icon: HardHat, title: "Construction & Field Workers", desc: "Hot meals on site, no microwave needed." },
-  { icon: BriefcaseBusiness, title: "Office Professionals", desc: "Skip the cafeteria, enjoy home-cooked meals." },
-  { icon: GraduationCap, title: "Students", desc: "Warm lunches at school, cool snacks after class." },
-  { icon: Plane, title: "Travelers & Tourists", desc: "Eat well on the road, in any climate." },
 ];
 
 export default function Index() {
@@ -79,26 +74,64 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Features */}
+      {/* Product Gallery Showcase */}
       <section className="py-24">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="font-display text-3xl lg:text-4xl font-bold mb-4">See Gomex in Action</h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+              Designed to look as good as it performs. Every angle, every detail — crafted with purpose.
+            </p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="col-span-2 row-span-2">
+              <img src={productAngle} alt="Gomex product angle view" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+            <div>
+              <img src={productTemp} alt="Digital temperature display" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+            <div>
+              <img src={lifestyleCarry} alt="Carrying Gomex on the go" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+            <div>
+              <img src={productOpen} alt="Gomex with fresh food inside" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+            <div>
+              <img src={productCharging} alt="USB-C charging" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Visual Features */}
+      <section className="py-24 bg-card">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="font-display text-3xl lg:text-4xl font-bold mb-4">Engineered for Everyday Life</h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Cutting-edge thermal technology meets thoughtful design. Every feature built with purpose.
+              Cutting-edge thermal technology meets thoughtful design.
             </p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {features.map((f, i) => (
+          <div className="space-y-16">
+            {visualFeatures.map((f, i) => (
               <div
                 key={f.title}
-                className="group bg-card rounded-2xl p-8 border border-border hover:border-primary/30 hover:shadow-lg transition-all duration-300"
+                className={`grid md:grid-cols-2 gap-8 items-center ${i % 2 === 1 ? "md:direction-rtl" : ""}`}
               >
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
-                  <f.icon className="h-6 w-6 text-primary" />
+                <div className={`${i % 2 === 1 ? "md:order-2" : ""}`}>
+                  <img
+                    src={f.image}
+                    alt={f.title}
+                    className="w-full h-72 md:h-96 object-cover rounded-2xl shadow-lg"
+                  />
                 </div>
-                <h3 className="font-display font-semibold text-lg mb-2">{f.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">{f.desc}</p>
+                <div className={`space-y-4 ${i % 2 === 1 ? "md:order-1" : ""}`}>
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+                    <f.icon className="h-6 w-6 text-primary" />
+                  </div>
+                  <h3 className="font-display text-2xl lg:text-3xl font-bold">{f.title}</h3>
+                  <p className="text-muted-foreground text-lg leading-relaxed max-w-md">{f.desc}</p>
+                </div>
               </div>
             ))}
           </div>
@@ -106,7 +139,7 @@ export default function Index() {
       </section>
 
       {/* How it works */}
-      <section className="py-24 bg-card">
+      <section className="py-24">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="font-display text-3xl lg:text-4xl font-bold mb-4">How Gomex Works</h2>
@@ -124,27 +157,6 @@ export default function Index() {
           <div className="mt-16 grid md:grid-cols-2 gap-6">
             <img src={lifestyleOffice} alt="Using Gomex at the office" className="rounded-2xl shadow-lg w-full h-64 object-cover" />
             <img src={lifestyleOutdoor} alt="Using Gomex outdoors" className="rounded-2xl shadow-lg w-full h-64 object-cover" />
-          </div>
-        </div>
-      </section>
-
-      {/* Who it's for */}
-      <section className="py-24">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="font-display text-3xl lg:text-4xl font-bold mb-4">Designed for Everyone</h2>
-            <p className="text-muted-foreground text-lg">From job sites to classrooms, Gomex fits your life.</p>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {audiences.map((a) => (
-              <div key={a.title} className="bg-card rounded-2xl p-6 border border-border text-center hover:shadow-md transition-shadow">
-                <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                  <a.icon className="h-7 w-7 text-primary" />
-                </div>
-                <h3 className="font-display font-semibold mb-2">{a.title}</h3>
-                <p className="text-muted-foreground text-sm">{a.desc}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
