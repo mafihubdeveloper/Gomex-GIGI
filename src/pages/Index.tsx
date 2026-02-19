@@ -9,6 +9,7 @@ import productTemp from "@/assets/product-detail-temp.jpg";
 import productOpen from "@/assets/product-open-food.jpg";
 import lifestyleCarry from "@/assets/lifestyle-carry.jpg";
 import productCharging from "@/assets/product-charging.jpg";
+import productCutaway from "@/assets/product-cutaway.png";
 import { products } from "@/data/products";
 
 const visualFeatures = [
@@ -83,21 +84,21 @@ export default function Index() {
               Designed to look as good as it performs. Every angle, every detail — crafted with purpose.
             </p>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div className="col-span-2 row-span-2">
-              <img src={productAngle} alt="Gomex product angle view" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
+            <div>
+              <img src={productAngle} alt="Gomex product angle view" className="w-full h-64 object-cover rounded-2xl shadow-lg" />
             </div>
             <div>
-              <img src={productTemp} alt="Digital temperature display" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+              <img src={productTemp} alt="Digital temperature display" className="w-full h-64 object-cover rounded-2xl shadow-lg" />
             </div>
             <div>
-              <img src={lifestyleCarry} alt="Carrying Gomex on the go" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+              <img src={productCutaway} alt="Gomex internal technology cutaway" className="w-full h-64 object-cover rounded-2xl shadow-lg" />
             </div>
             <div>
-              <img src={productOpen} alt="Gomex with fresh food inside" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+              <img src={productOpen} alt="Gomex with fresh food inside" className="w-full h-64 object-cover rounded-2xl shadow-lg" />
             </div>
             <div>
-              <img src={productCharging} alt="USB-C charging" className="w-full h-full object-cover rounded-2xl shadow-lg" />
+              <img src={productCharging} alt="USB-C charging" className="w-full h-64 object-cover rounded-2xl shadow-lg" />
             </div>
           </div>
         </div>
