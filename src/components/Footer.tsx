@@ -34,7 +34,7 @@ export default function Footer() {
             <div className="space-y-2">
               <Link to="/faq" className="block text-sm text-muted-foreground hover:text-primary transition-colors">Help Center</Link>
               <Link to="/contact" className="block text-sm text-muted-foreground hover:text-primary transition-colors">Get in Touch</Link>
-              <p className="text-sm text-muted-foreground">support@gomex.com</p>
+              <p className="text-sm text-muted-foreground">info@gmiculinae.co.za</p>
             </div>
           </div>
         </div>
