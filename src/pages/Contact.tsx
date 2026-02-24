@@ -29,7 +29,7 @@ export default function Contact() {
 
       <div className="grid md:grid-cols-3 gap-8 mb-16">
         {[
-          { icon: Mail, title: "Email", value: "support@gomex.com" },
+          { icon: Mail, title: "Email", value: "info@gmiculinae.co.za" },
           { icon: Phone, title: "Phone", value: "+1 (555) 123-4567" },
           { icon: MapPin, title: "Office", value: "San Francisco, CA" },
         ].map((c) => (
