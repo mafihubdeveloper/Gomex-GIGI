@@ -100,10 +100,10 @@ export default function ProductDetail() {
 
           <div className="flex items-baseline gap-3">
             <span className="font-display text-3xl font-bold text-primary">
-              ${product.sizes[selectedSize].price}
+              R{product.sizes[selectedSize].price}
             </span>
             {product.originalPrice && (
-              <span className="text-lg text-muted-foreground line-through">${product.originalPrice}</span>
+              <span className="text-lg text-muted-foreground line-through">R{product.originalPrice}</span>
             )}
           </div>
 
@@ -176,7 +176,7 @@ export default function ProductDetail() {
           </div>
 
           <div className="flex items-center gap-2 text-sm text-muted-foreground">
-            <Check className="h-4 w-4 text-primary" /> Free shipping on orders over $100
+            <Check className="h-4 w-4 text-primary" /> Free shipping on orders over R100
           </div>
 
           {/* Features list */}

@@ -70,7 +70,7 @@ export default function Checkout() {
             className="w-full"
             onClick={() => { clearCart(); setSubmitted(true); }}
           >
-            Place Order — ${(totalPrice + shipping).toFixed(2)}
+            Place Order — R{(totalPrice + shipping).toFixed(2)}
           </Button>
         </div>
 
@@ -84,15 +84,15 @@ export default function Checkout() {
                   <p className="text-sm font-medium truncate">{item.name}</p>
                   <p className="text-xs text-muted-foreground">{item.size} · {item.color} · ×{item.quantity}</p>
                 </div>
-                <span className="text-sm font-medium">${(item.price * item.quantity).toFixed(2)}</span>
+                <span className="text-sm font-medium">R{(item.price * item.quantity).toFixed(2)}</span>
               </div>
             ))}
             <div className="border-t border-border pt-3 space-y-1 text-sm">
-              <div className="flex justify-between"><span className="text-muted-foreground">Subtotal</span><span>${totalPrice.toFixed(2)}</span></div>
-              <div className="flex justify-between"><span className="text-muted-foreground">Shipping</span><span>{shipping === 0 ? "Free" : `$${shipping}`}</span></div>
+              <div className="flex justify-between"><span className="text-muted-foreground">Subtotal</span><span>R{totalPrice.toFixed(2)}</span></div>
+              <div className="flex justify-between"><span className="text-muted-foreground">Shipping</span><span>{shipping === 0 ? "Free" : `R${shipping}`}</span></div>
               <div className="flex justify-between font-semibold pt-2 border-t border-border">
                 <span>Total</span>
-                <span className="font-display text-primary">${(totalPrice + shipping).toFixed(2)}</span>
+                <span className="font-display text-primary">R{(totalPrice + shipping).toFixed(2)}</span>
               </div>
             </div>
           </div>
