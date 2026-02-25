@@ -2,6 +2,9 @@ import heroProduct from "@/assets/hero-product.jpg";
 import productFront from "@/assets/product-front.jpg";
 import lifestyleOffice from "@/assets/lifestyle-office.jpg";
 import lifestyleOutdoor from "@/assets/lifestyle-outdoor.jpg";
+import gomexProCharcoal from "@/assets/gomex-pro-charcoal.png";
+import gomexProWhite from "@/assets/gomex-pro-white.png";
+import gomexProGreen from "@/assets/gomex-pro-green.png";
 
 export interface Product {
   id: string;
@@ -81,14 +84,15 @@ export const products: Product[] = [
     subtitle: "Dual-Compartment Smart Box",
     price: 139.99,
     originalPrice: 169.99,
-    images: [heroProduct, productFront, lifestyleOffice, lifestyleOutdoor],
+    images: [gomexProCharcoal, gomexProWhite, gomexProGreen],
     sizes: [
       { label: "Standard", capacity: "1.5L (2×0.75L)", price: 139.99 },
       { label: "Large", capacity: "2.0L (2×1.0L)", price: 159.99 },
     ],
     colors: [
+      { name: "Charcoal", hex: "#5A5A5A" },
       { name: "Pearl White", hex: "#F5F0EB" },
-      { name: "Midnight Black", hex: "#1A1A1A" },
+      { name: "Sage Green", hex: "#8FA880" },
     ],
     rating: 4.9,
     reviewCount: 128,
