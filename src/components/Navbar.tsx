@@ -9,7 +9,6 @@ const navLinks = [
   { to: "/products", label: "Shop" },
   { to: "/bulk-orders", label: "Bulk Orders" },
   { to: "/about", label: "About" },
-  { to: "/faq", label: "FAQ" },
   { to: "/contact", label: "Contact" },
 ];
 
