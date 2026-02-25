@@ -53,9 +53,9 @@ export default function Products() {
               <h3 className="font-display font-semibold text-xl">{p.name}</h3>
               <p className="text-sm text-muted-foreground">{p.subtitle}</p>
               <div className="flex items-center gap-3 pt-1">
-                <span className="font-display font-bold text-2xl text-primary">${p.price}</span>
+                <span className="font-display font-bold text-2xl text-primary">R{p.price}</span>
                 {p.originalPrice && (
-                  <span className="text-muted-foreground line-through">${p.originalPrice}</span>
+                  <span className="text-muted-foreground line-through">R{p.originalPrice}</span>
                 )}
               </div>
               <div className="flex gap-2 pt-2">

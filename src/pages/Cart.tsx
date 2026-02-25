@@ -35,7 +35,7 @@ export default function Cart() {
                 <p className="text-sm text-muted-foreground">
                   {item.size} · {item.color}
                 </p>
-                <p className="font-display font-bold text-primary mt-1">${item.price}</p>
+                <p className="font-display font-bold text-primary mt-1">R{item.price}</p>
               </div>
               <div className="flex items-center gap-2">
                 <button
@@ -67,16 +67,16 @@ export default function Cart() {
           <div className="space-y-2 text-sm">
             <div className="flex justify-between">
               <span className="text-muted-foreground">Subtotal</span>
-              <span className="font-medium">${totalPrice.toFixed(2)}</span>
+              <span className="font-medium">R{totalPrice.toFixed(2)}</span>
             </div>
             <div className="flex justify-between">
               <span className="text-muted-foreground">Shipping</span>
-              <span className="font-medium">{totalPrice >= 100 ? "Free" : "$9.99"}</span>
+              <span className="font-medium">{totalPrice >= 100 ? "Free" : "R9.99"}</span>
             </div>
             <div className="border-t border-border pt-2 flex justify-between">
               <span className="font-semibold">Total</span>
               <span className="font-display font-bold text-xl text-primary">
-                ${(totalPrice + (totalPrice >= 100 ? 0 : 9.99)).toFixed(2)}
+                R{(totalPrice + (totalPrice >= 100 ? 0 : 9.99)).toFixed(2)}
               </span>
             </div>
           </div>

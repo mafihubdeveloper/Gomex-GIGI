@@ -63,9 +63,9 @@ export default function BulkOrders() {
               </tr>
             </thead>
             <tbody className="text-muted-foreground">
-              <tr className="border-b border-border"><td className="py-3 pr-4 font-medium text-foreground">50–99</td><td className="py-3 px-4">15% off</td><td className="py-3 px-4">$50.99</td><td className="py-3 px-4">$76.49</td><td className="py-3 pl-4">$118.99</td></tr>
-              <tr className="border-b border-border"><td className="py-3 pr-4 font-medium text-foreground">100–499</td><td className="py-3 px-4">25% off</td><td className="py-3 px-4">$44.99</td><td className="py-3 px-4">$67.49</td><td className="py-3 pl-4">$104.99</td></tr>
-              <tr><td className="py-3 pr-4 font-medium text-foreground">500+</td><td className="py-3 px-4">40% off</td><td className="py-3 px-4">$35.99</td><td className="py-3 px-4">$53.99</td><td className="py-3 pl-4">$83.99</td></tr>
+              <tr className="border-b border-border"><td className="py-3 pr-4 font-medium text-foreground">50–99</td><td className="py-3 px-4">15% off</td><td className="py-3 px-4">R50.99</td><td className="py-3 px-4">R76.49</td><td className="py-3 pl-4">R118.99</td></tr>
+              <tr className="border-b border-border"><td className="py-3 pr-4 font-medium text-foreground">100–499</td><td className="py-3 px-4">25% off</td><td className="py-3 px-4">R44.99</td><td className="py-3 px-4">R67.49</td><td className="py-3 pl-4">R104.99</td></tr>
+              <tr><td className="py-3 pr-4 font-medium text-foreground">500+</td><td className="py-3 px-4">40% off</td><td className="py-3 px-4">R35.99</td><td className="py-3 px-4">R53.99</td><td className="py-3 pl-4">R83.99</td></tr>
             </tbody>
           </table>
         </div>

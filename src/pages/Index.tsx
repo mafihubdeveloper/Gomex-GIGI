@@ -187,9 +187,9 @@ export default function Index() {
                   <h3 className="font-display font-semibold text-lg">{p.name}</h3>
                   <p className="text-sm text-muted-foreground">{p.subtitle}</p>
                   <div className="flex items-center gap-2 pt-2">
-                    <span className="font-display font-bold text-xl text-primary">${p.price}</span>
+                    <span className="font-display font-bold text-xl text-primary">R{p.price}</span>
                     {p.originalPrice && (
-                      <span className="text-sm text-muted-foreground line-through">${p.originalPrice}</span>
+                      <span className="text-sm text-muted-foreground line-through">R{p.originalPrice}</span>
                     )}
                   </div>
                   <div className="flex items-center gap-1 text-sm text-muted-foreground">
