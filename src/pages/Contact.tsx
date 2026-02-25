@@ -31,7 +31,7 @@ export default function Contact() {
         {[
           { icon: Mail, title: "Email", value: "info@gmiculinae.co.za" },
           { icon: Phone, title: "Phone", value: "+27 768644802" },
-          { icon: MapPin, title: "Office", value: "San Francisco, CA" },
+          { icon: MapPin, title: "Office", value: "Mafikeng" },
         ].map((c) => (
           <div key={c.title} className="bg-card rounded-2xl border border-border p-6 text-center">
             <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mx-auto mb-4">
