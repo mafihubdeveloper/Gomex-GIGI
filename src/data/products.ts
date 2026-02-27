@@ -9,6 +9,7 @@ import gomexProPink from "@/assets/gomex-pro-pink.png";
 import gomexChillGreen from "@/assets/gomex-chill-green.png";
 import gomexChillGrey from "@/assets/gomex-chill-grey.png";
 import gomexChillCharcoal from "@/assets/gomex-chill-charcoal.png";
+import gomexChillNavy from "@/assets/gomex-chill-navy.png";
 
 export interface Product {
   id: string;
@@ -171,14 +172,15 @@ export const products: Product[] = [
     name: "Gomex Chill",
     subtitle: "Dual-Zone Smart Cooler Box",
     price: 12.00,
-    images: [gomexChillGreen, gomexChillGrey, gomexChillCharcoal],
+    images: [gomexChillCharcoal, gomexChillNavy, gomexChillGrey, gomexChillGreen],
     sizes: [
       { label: "Standard", capacity: "6L", price: 12.00 },
     ],
     colors: [
-      { name: "Forest Green", hex: "#4A6B4A" },
-      { name: "Slate Grey", hex: "#6B7B8D" },
       { name: "Deep Charcoal", hex: "#3A3F47" },
+      { name: "Navy Blue", hex: "#2B3A5C" },
+      { name: "Slate Grey", hex: "#6B7B8D" },
+      { name: "Forest Green", hex: "#4A6B4A" },
     ],
     rating: 4.8,
     reviewCount: 64,
