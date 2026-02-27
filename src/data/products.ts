@@ -6,6 +6,9 @@ import gomexProCharcoal from "@/assets/gomex-pro-charcoal.png";
 import gomexProWhite from "@/assets/gomex-pro-white.png";
 import gomexProGreen from "@/assets/gomex-pro-green.png";
 import gomexProPink from "@/assets/gomex-pro-pink.png";
+import gomexChillGreen from "@/assets/gomex-chill-green.png";
+import gomexChillGrey from "@/assets/gomex-chill-grey.png";
+import gomexChillCharcoal from "@/assets/gomex-chill-charcoal.png";
 
 export interface Product {
   id: string;
@@ -159,6 +162,46 @@ export const products: Product[] = [
       "Weight": "420g (Mini)",
       "Dimensions": "14 × 10 × 10 cm",
       "Safety": "Auto-shutoff",
+      "Warranty": "1 Year",
+    },
+    inStock: true,
+  },
+  {
+    id: "gomex-chill",
+    name: "Gomex Chill",
+    subtitle: "Dual-Zone Smart Cooler Box",
+    price: 12.00,
+    images: [gomexChillGreen, gomexChillGrey, gomexChillCharcoal],
+    sizes: [
+      { label: "Standard", capacity: "6L", price: 12.00 },
+    ],
+    colors: [
+      { name: "Forest Green", hex: "#4A6B4A" },
+      { name: "Slate Grey", hex: "#6B7B8D" },
+      { name: "Deep Charcoal", hex: "#3A3F47" },
+    ],
+    rating: 4.8,
+    reviewCount: 64,
+    description: "The Gomex Chill is a dual-zone smart cooler box with simultaneous cooling and warming compartments. Keep drinks ice-cold at 5°C while warming snacks at 55°C — perfect for road trips, picnics, and outdoor events.",
+    features: [
+      "Dual-zone: cool (5°C) & warm (55°C) simultaneously",
+      "Fits bottles, cans & snacks",
+      "Digital LED temperature display",
+      "Portable & lightweight design",
+      "USB-C rechargeable battery",
+      "Food-grade interior lining",
+      "Leak-proof sealed compartments",
+      "One-touch smart controls",
+    ],
+    specs: {
+      "Cooling Zone": "5°C",
+      "Warming Zone": "55°C",
+      "Capacity": "6 Litres",
+      "Charging": "USB-C",
+      "Material": "ABS Shell + Food-Grade Interior",
+      "Weight": "1.2kg",
+      "Dimensions": "30 × 20 × 15 cm",
+      "Safety": "Auto-shutoff, overheat protection",
       "Warranty": "1 Year",
     },
     inStock: true,
