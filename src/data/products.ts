@@ -171,10 +171,11 @@ export const products: Product[] = [
     id: "gomex-chill",
     name: "Gomex Chill",
     subtitle: "Dual-Zone Smart Cooler Box",
-    price: 12.00,
+    price: 1950.00,
+    originalPrice: 2000.00,
     images: [gomexChillCharcoal, gomexChillNavy, gomexChillGrey, gomexChillGreen],
     sizes: [
-      { label: "Standard", capacity: "6L", price: 12.00 },
+      { label: "Standard", capacity: "6L", price: 1950.00 },
     ],
     colors: [
       { name: "Deep Charcoal", hex: "#3A3F47" },
