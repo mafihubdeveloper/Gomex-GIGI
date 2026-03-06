@@ -87,8 +87,8 @@ export const products: Product[] = [
     id: "gomex-pro",
     name: "Gomex Pro",
     subtitle: "Dual-Compartment Smart Box",
-    price: 139.99,
-    originalPrice: 169.99,
+    price: 2000,
+    originalPrice: 2500,
     images: [gomexProCharcoal, gomexProWhite, gomexProGreen, gomexProPink],
     sizes: [
       { label: "Standard", capacity: "1.5L (2×0.75L)", price: 139.99 },
