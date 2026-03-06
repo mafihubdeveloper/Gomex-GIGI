@@ -44,8 +44,8 @@ export const products: Product[] = [
     id: "gomex-standard",
     name: "Gomex Standard",
     subtitle: "Smart Thermal Lunch Box",
-    price: 89.99,
-    originalPrice: 119.99,
+    price: 1949.99,
+    originalPrice: 1999.99,
     images: [productFront, heroProduct, lifestyleOffice, lifestyleOutdoor],
     sizes: [
       { label: "Standard", capacity: "1.0L", price: 89.99 },
@@ -87,8 +87,8 @@ export const products: Product[] = [
     id: "gomex-pro",
     name: "Gomex Pro",
     subtitle: "Dual-Compartment Smart Box",
-    price: 2000,
-    originalPrice: 2500,
+    price: 2699.99,
+    originalPrice: 2999.99,
     images: [gomexProCharcoal, gomexProWhite, gomexProGreen, gomexProPink],
     sizes: [
       { label: "Standard", capacity: "1.5L (2×0.75L)", price: 139.99 },
@@ -130,7 +130,7 @@ export const products: Product[] = [
     id: "gomex-mini",
     name: "Gomex Mini",
     subtitle: "Compact Smart Container",
-    price: 59.99,
+    price: 1700.49,
     images: [lifestyleOffice, productFront, heroProduct, lifestyleOutdoor],
     sizes: [
       { label: "Mini", capacity: "0.5L", price: 59.99 },
@@ -171,8 +171,8 @@ export const products: Product[] = [
     id: "gomex-chill",
     name: "Gomex Chill",
     subtitle: "Dual-Zone Smart Cooler Box",
-    price: 1950.00,
-    originalPrice: 2000.00,
+    price: 1999.99,
+    originalPrice: 2499.99,
     images: [gomexChillCharcoal, gomexChillNavy, gomexChillGrey, gomexChillGreen],
     sizes: [
       { label: "Standard", capacity: "6L", price: 1950.00 },
