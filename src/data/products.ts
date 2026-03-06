@@ -2,6 +2,9 @@ import heroProduct from "@/assets/hero-product.jpg";
 import productFront from "@/assets/product-front.jpg";
 import lifestyleOffice from "@/assets/lifestyle-office.jpg";
 import lifestyleOutdoor from "@/assets/lifestyle-outdoor.jpg";
+import gomexStandardBlack from "@/assets/gomex-standard-black.png";
+import gomexStandardLightblue from "@/assets/gomex-standard-lightblue.png";
+import gomexStandardPurple from "@/assets/gomex-standard-purple.png";
 import gomexProCharcoal from "@/assets/gomex-pro-charcoal.png";
 import gomexProWhite from "@/assets/gomex-pro-white.png";
 import gomexProGreen from "@/assets/gomex-pro-green.png";
@@ -46,7 +49,7 @@ export const products: Product[] = [
     subtitle: "Smart Thermal Lunch Box",
     price: 1949.99,
     originalPrice: 1999.99,
-    images: [productFront, heroProduct, lifestyleOffice, lifestyleOutdoor],
+    images: [productFront, gomexStandardBlack, gomexStandardLightblue, gomexStandardPurple],
     sizes: [
       { label: "Standard", capacity: "1.0L", price: 89.99 },
       { label: "Large", capacity: "1.5L", price: 109.99 },
