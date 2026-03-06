@@ -49,7 +49,7 @@ export const products: Product[] = [
     subtitle: "Smart Thermal Lunch Box",
     price: 1949.99,
     originalPrice: 1999.99,
-    images: [productFront, heroProduct, lifestyleOffice, lifestyleOutdoor],
+    images: [productFront, gomexStandardBlack, gomexStandardLightblue, gomexStandardPurple],
     sizes: [
       { label: "Standard", capacity: "1.0L", price: 89.99 },
       { label: "Large", capacity: "1.5L", price: 109.99 },
