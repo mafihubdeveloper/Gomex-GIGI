@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import logo from "@/assets/gmi-culinae-logo.png";
 
 export default function Footer() {
   return (
@@ -6,7 +7,7 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-16">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div>
-            <h3 className="font-display text-xl font-bold mb-4">GOMEX</h3>
+            <img src={logo} alt="GMI Culinae logo" className="h-12 w-auto mb-4" />
             <p className="text-sm text-muted-foreground leading-relaxed">
               Smart thermal lunch solutions for the modern lifestyle. Heat it. Cool it. Love it.
             </p>
