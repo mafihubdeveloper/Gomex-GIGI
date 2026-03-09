@@ -21,8 +21,8 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border">
       <div className="container mx-auto flex items-center justify-between h-16 px-4">
-        <Link to="/" className="font-display text-2xl font-bold tracking-tight text-foreground">
-          GOMEX
+        <Link to="/" className="flex items-center">
+          <img src={logo} alt="GMI Culinae logo" className="h-10 w-auto" />
         </Link>
 
         {/* Desktop nav */}
