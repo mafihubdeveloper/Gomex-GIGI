@@ -134,7 +134,7 @@ export const products: Product[] = [
     name: "Gomex Mini",
     subtitle: "Compact Smart Container",
     price: 1700.49,
-    images: [lifestyleOffice, productFront, heroProduct, lifestyleOutdoor],
+    images: [lifestyleOffice, lifestyleOutdoor],
     sizes: [
       { label: "Mini", capacity: "0.5L", price: 59.99 },
       { label: "Standard", capacity: "0.75L", price: 69.99 },
