@@ -100,7 +100,7 @@ export default function ProductDetail() {
 
           <div className="flex items-baseline gap-3">
             <span className="font-display text-3xl font-bold text-primary">
-              R{product.sizes[selectedSize].price}
+              R{product.price.toFixed(2)}
             </span>
             {product.originalPrice && (
               <span className="text-lg text-muted-foreground line-through">R{product.originalPrice}</span>
