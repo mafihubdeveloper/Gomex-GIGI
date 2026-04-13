@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "@/assets/gmi-culinae-logo.png";
+import logo from "@/assets/gmi-culinae-logo-Final.png";
 
 export default function Footer() {
   return (

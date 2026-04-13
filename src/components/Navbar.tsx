@@ -1,7 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import { useState } from "react";
 import { ShoppingCart, Menu, X } from "lucide-react";
-import logo from "@/assets/gmi-culinae-logo.png";
+import logo from "@/assets/gmi-culinae-logo-Final.png";
 import { useCart } from "@/contexts/CartContext";
 import { Button } from "@/components/ui/button";
 
